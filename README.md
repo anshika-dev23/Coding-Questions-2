@@ -11,6 +11,7 @@
 | [0075-sort-colors](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0239-sliding-window-maximum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0283-move-zeroes) |
@@ -157,6 +158,7 @@
 | [0042-trapping-rain-water](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0234-palindrome-linked-list) |
@@ -210,6 +212,7 @@
 | [0002-add-two-numbers](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0029-divide-two-integers) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0166-fraction-to-recurring-decimal) |
 | [0258-add-digits](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0412-fizz-buzz) |

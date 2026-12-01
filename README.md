@@ -72,6 +72,7 @@
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0404-sum-of-left-leaves) |
 | [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -85,6 +86,7 @@
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -95,6 +97,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -109,6 +112,7 @@
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0404-sum-of-left-leaves) |
 | [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Divide and Conquer
 |  |

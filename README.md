@@ -22,6 +22,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0907-sum-of-subarray-minimums) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1470-shuffle-the-array) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1920-build-array-from-permutation) |
@@ -174,6 +175,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
@@ -185,6 +187,7 @@
 | [0739-daily-temperatures](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0907-sum-of-subarray-minimums) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Hash Table
 |  |
 | ------- |

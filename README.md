@@ -362,4 +362,8 @@
 | ------- |
 | [0901-online-stock-span](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0933-number-of-recent-calls) |
+## Database
+|  |
+| ------- |
+| [1148-article-views-i](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1148-article-views-i) |
 <!---LeetCode Topics End-->

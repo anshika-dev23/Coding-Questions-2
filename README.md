@@ -69,6 +69,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -110,6 +112,7 @@
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |

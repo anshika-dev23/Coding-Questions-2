@@ -68,6 +68,7 @@
 | [0110-balanced-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [0110-balanced-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -86,6 +88,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -97,6 +100,7 @@
 | [0110-balanced-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |

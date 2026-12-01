@@ -245,6 +245,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0933-number-of-recent-calls) |
 ## Counting
 |  |
 | ------- |
@@ -310,6 +311,7 @@
 | [0225-implement-stack-using-queues](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0933-number-of-recent-calls) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -327,4 +329,5 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->

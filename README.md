@@ -41,6 +41,7 @@
 | [0049-group-anagrams](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0049-group-anagrams) |
 | [0166-fraction-to-recurring-decimal](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0166-fraction-to-recurring-decimal) |
 | [0242-valid-anagram](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0412-fizz-buzz) |
@@ -70,6 +71,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -82,6 +84,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -105,6 +108,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0700-search-in-a-binary-search-tree) |
 ## Divide and Conquer
 |  |
@@ -317,6 +321,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0257-binary-tree-paths) |
 ## Bracket Sequences
 |  |
 | ------- |

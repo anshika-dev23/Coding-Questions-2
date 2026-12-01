@@ -44,6 +44,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0709-to-lower-case) |
+| [0844-backspace-string-compare](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1108-defanging-an-ip-address) |
@@ -117,6 +118,7 @@
 | [0283-move-zeroes](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0345-reverse-vowels-of-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -160,6 +162,7 @@
 | [0234-palindrome-linked-list](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0907-sum-of-subarray-minimums) |
@@ -220,6 +223,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0412-fizz-buzz) |
+| [0844-backspace-string-compare](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anshika-dev23/Coding-Questions-2/tree/master/1929-concatenation-of-array) |
 ## Bit Manipulation
